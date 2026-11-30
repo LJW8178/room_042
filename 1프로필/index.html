@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="디자이너 이주원의 프로필과 AUREA 프로젝트를 담은 포트폴리오">
+  <title>이주원 | 포트폴리오</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="assets/vendor/jquery-3.7.1.min.js"></script>
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <main>
+    <section class="hero page-width" aria-label="포트폴리오 표지">
+      <div class="hero__window">
+        <img src="image/backimg1.png" alt="" width="1671" height="941" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="profile page-width" aria-labelledby="profile-name">
+      <p class="profile__running-head">LEE JUWON / PERSONAL PORTFOLIO</p>
+      <div class="profile__layout">
+        <div class="identity" data-slide="left">
+          <div class="identity__photo">
+            <img src="image/ljw.jpg" alt="이주원 프로필 사진" width="804" height="1052">
+          </div>
+          <div class="identity__caption">
+            <h1 id="profile-name">이주원</h1>
+            <p class="identity__english">Lee Juwon</p>
+            <p class="identity__date">2000-00-00</p>
+          </div>
+        </div>
+
+        <div class="profile__details">
+          <p class="profile__intro" data-slide="right"><strong>감성</strong>으로 바라보고 <strong>논리</strong>로 풀어내는 디자이너 이주원 입니다</p>
+          <div class="profile__row profile__row--primary" data-slide="right">
+            <section class="information">
+              <h2>EDUCATION</h2>
+              <ul>
+                <li>000고등학교</li>
+                <li>000 대학교</li>
+              </ul>
+            </section>
+            <section class="information">
+              <h2>SKILLS</h2>
+              <ul>
+                <li>UI/UX DESIGN</li>
+                <li>WEB PUBLISHING</li>
+                <li>VISUAL DESIGN</li>
+              </ul>
+            </section>
+            <section class="information">
+              <h2>TOOLS</h2>
+              <ul class="information__tools">
+                <li>Figma</li>
+                <li>Photoshop</li>
+                <li>Illustrator</li>
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>VS Code</li>
+              </ul>
+            </section>
+          </div>
+
+          <div class="profile__row profile__row--secondary" data-slide="right">
+            <section class="information">
+              <h2>ACTIVITIES</h2>
+              <p>UI/UX 웹디자인<br>&amp; 웹퍼블리셔 양성과정</p>
+            </section>
+            <section class="information">
+              <h2>LICENSE</h2>
+              <p>웹디자인기능사</p>
+            </section>
+            <section class="information information--contact">
+              <h2>CONTACT</h2>
+              <ul>
+                <li>ooo@ooooo.com</li>
+                <li>010-oooo-oooo</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+      <p class="profile__footer">PROFILE / INFORMATION</p>
+    </section>
+
+    <section class="projects" aria-label="AUREA 프로젝트 목업">
+      <div class="projects__window" role="group" aria-label="가로로 보는 프로젝트 이미지" tabindex="0">
+        <ul class="projects__track">
+          <li class="project project--monitor">
+            <div class="back">
+              <button type="button" class="web-btn">WEBSITE</button>
+              <button type="button" class="pro-btn">PROCESS</button>
+              <button type="button" class="pdf-btn">PDF</button>
+            </div>
+            <img src="image/2026_11_30과제목업3.png" alt="AUREA 홈페이지가 표시된 데스크톱 모니터" width="4000" height="2668" decoding="async">
+          </li>
+          <li class="project project--desktop">
+            <img src="image/2026_11_30과제목업2(데스크탑1).png" alt="AUREA 데스크톱 화면과 상세 페이지 구성" width="4500" height="3000" decoding="async">
+          </li>
+          <li class="project project--mobile">
+            <img src="image/2026_11_30과제목업1(아이폰).png" alt="AUREA 모바일 화면과 콘텐츠 구성" width="4500" height="3000" decoding="async">
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing page-width">
+    <p><strong>감성</strong>으로 바라보고 <strong>논리</strong>로 풀어내는 디자이너 이주원 입니다</p>
+    <div class="closing__art" aria-hidden="true">
+      <div class="closing__layer closing__layer--wood" data-parallax="-96">
+        <img src="image/wood_ornament.png" alt="" width="2172" height="724" decoding="async">
+      </div>
+      <div class="closing__layer closing__layer--waterfall" data-parallax="64">
+        <img src="image/silk_ornament_2.png" alt="" width="941" height="1672" decoding="async">
+      </div>
+      <div class="closing__layer closing__layer--ribbon" data-parallax="106">
+        <div class="closing__ribbon-crop">
+          <img src="image/silk_ornament_1.png" alt="" width="2173" height="724" decoding="async">
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
