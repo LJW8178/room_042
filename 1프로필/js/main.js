@@ -4,6 +4,10 @@
   if (!$ || !gsap || !ScrollTrigger) return;
 
   $(function () {
+    $('.back > button').on('click', function () {
+      $(this).addClass('active');
+    });
+
     gsap.registerPlugin(ScrollTrigger);
 
     const motion = gsap.matchMedia();
@@ -75,3 +79,4 @@
     document.fonts.ready.then(() => ScrollTrigger.refresh());
   });
 })(window.jQuery, window.gsap, window.ScrollTrigger);
+

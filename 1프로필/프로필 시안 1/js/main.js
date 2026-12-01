@@ -38,3 +38,9 @@
     $('img').on('load.portfolio', function () { ScrollTrigger.refresh(); });
   });
 })(window.jQuery);
+
+$(document).ready(function() {
+  $(".web-btn").click(function() {
+    $(".web-btn").addClass("active")
+  });
+});

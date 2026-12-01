@@ -140,15 +140,74 @@ main { overflow-x: clip; }
   position: relative;
 }
 .back {
-  border: 1px solid red;
-  background-color: rgba(255, 255, 255, 0.8);
+  background-color: rgba(0, 0, 0, 0.75);
   position: absolute;
   inset: 0;
   z-index: 1;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
-  gap: 12px;
+  gap: 16px;
+  padding: 20px 18px 44px;
+}
+.back > button {
+  appearance: none;
+  flex: none;
+  width: 94px;
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 5px;
+  background: transparent;
+  color: #fff;
+  font: 700 11px / 1 Inter, 'Noto Sans KR', sans-serif;
+  cursor: pointer;
+}
+.back > .pdf-btn {
+  width: 68px;
+}
+.back > button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.back > button.active {
+  color: red;
+}
+.project-popup {
+  display: none;
+  padding: 64px 24px 24px;
+  width: min(1440px, calc(100% - 40px));
+  height: min(1000px, calc(100dvh - 40px));
+  justify-content: flex-end;
+  border: 1px solid #333;
+  background: #fff;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  overflow: auto;
+  z-index: 1000;
+}
+.project-popup.active {
+  display: flex;
+}
+.project-popup__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+.project-popup__close:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
 }
 .project img { position: absolute; width: 112.5%; height: 100%; object-fit: cover; }
 .project--monitor img { width: 114.15%; height: 101.52%; top: -.527%; left: -2.8%; }
@@ -192,6 +251,9 @@ main { overflow-x: clip; }
 }
 
 @media (max-width: 700px) {
+  .back { gap: 8px; padding: 12px 10px 20px; }
+  .back > button { width: 78px; padding-inline: 8px; font-size: 10px; }
+  .back > .pdf-btn { width: 54px; }
   .hero { height: 76svh; min-height: 300px; }
   .hero__window img { left: 0; width: 100%; }
   .profile { padding-bottom: 48px; }
